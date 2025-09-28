@@ -39,7 +39,6 @@ let totalTime = 10;
 let quizTimer;
 let timerDispl = document.getElementById("timerDispl")
 
-
 // Global Varaiables
 let currQuesIndx = 0
 let score = 0
@@ -138,6 +137,7 @@ function handleNxtBtn() {
     currQuesIndx++
 
     if (currQuesIndx < questions.length) {
+        startQuiz()
         showQues()
     }
     else {
